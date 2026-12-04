@@ -1,4 +1,4 @@
-## Hi, I'm Giovana
+### Hi, I'm Giovana
 
 AI and full-stack engineer. I build multi-agent systems at AURELIUS and study Informatics at LMU.
 
